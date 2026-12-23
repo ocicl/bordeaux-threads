@@ -2,9 +2,14 @@
 
 Bordeaux-Threads is a Common Lisp threading library.
 
+This package is the upstream source below plus a temporary patch,
+=egcl.patch=, that adds Evergreen Common Lisp (EGCL) support.
+=prep.sh= applies it before packaging.  Remove both once
+https://github.com/sionescu/bordeaux-threads/pull/142 is merged.
+
 |---------+-----------------------------------------------------------------------------------|
 | source  | file:https://github.com/sionescu/bordeaux-threads/archive/refs/tags/v0.9.4.tar.gz |
-| version | 0.9.4                                                                             |
+| version | 0.0.0                                                                             |
 | systems | bordeaux-threads                                                                  |
 |---------+-----------------------------------------------------------------------------------|
    
